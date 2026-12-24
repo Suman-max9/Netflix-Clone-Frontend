@@ -1,1 +1,2 @@
-tests/** linguist-detectable=false
+# Report the website languages separately from the Python test suite.
+tests/**/*.py -linguist-detectable
