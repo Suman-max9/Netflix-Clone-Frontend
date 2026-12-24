@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix | Educational Clone</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="style1.css">
+    <script src="preferences.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <div class="main">
+            <nav>
+                <span><img src="assets/images/logo.svg" alt="Netflix"></span>
+                <div>
+                    <select class="btn" id="language" aria-label="Language" autocomplete="off">
+                        <option value="en" lang="en">English</option>
+                        <option value="hi" lang="hi">हिन्दी</option>
+                    </select>
+                    <a class="btn btn-red-sm" href="https://www.netflix.com/login" data-i18n="signIn">Sign In</a>
+                </div>
+            </nav>
+            <div class="box"></div>
+            <div class="hero">
+                <h1><span data-i18n="headline">Unlimited movies, TV</span><br><span data-i18n="headlineEnd"> shows, and more</span></h1>
+                <span data-i18n="pricing"> Starts at USD 2.99. Cancel anytime.</span>
+                <span data-i18n="invitation">Ready to watch? Enter your email to create or restart your membership.</span>
+                <form class="hero-buttons" action="https://www.netflix.com/signup">
+                    <!-- Validate locally. Leave the email out of the redirect URL. -->
+                    <input type="email" required autocomplete="email" aria-label="Email Address" placeholder="Email Address">
+                    <button class="btn btn-red" type="submit" data-i18n="start">Get Started &gt; </button>
+                </form>
+            </div>
+            <div class="separation"></div>
+        </div>
+        <section class="first">
+            <div>
+                <h2 data-i18n="tv">Enjoy on your TV</h2>
+                <span data-i18n="tvBody">Watch on smart TVs, PlayStation, Xbox, Chromecast, Apple TV, Blu-ray players and more.</span>
+            </div>
+            <div class="secImg">
+                <img src="assets/images/tv.png" alt="">
+                <video aria-hidden="true" playsinline src="assets/videos/video-tv-in-0819.m4v"
+                    autoplay loop muted></video>
+            </div>
+        </section>
+        <div class="separation"></div>
+
+        <section class="first">
+            <div class="secImg">
+                <img src="assets/images/mobile-0819.jpg" alt="">
+            </div>
+            <div>
+                <h2 data-i18n="downloads">Download your shows to watch offline</h2>
+                <span data-i18n="downloadsBody">Save your favourites easily and always have something to watch.</span>
+            </div>
+        </section>
+        <div class="separation"></div>
+
+        <section class="first">
+            <div>
+                <h2 data-i18n="everywhere">Watch everywhere</h2>
+                <span data-i18n="everywhereBody">Stream unlimited movies and TV shows on your phone, tablet, laptop, and TV.</span>
+            </div>
+            <div class="secImg">
+                <img src="assets/images/tv.png" alt="">
+                <video aria-hidden="true" playsinline src="assets/videos/video-devices-in.m4v" autoplay loop muted></video>
+            </div>
+        </section>
+
+        <div class="separation"></div>
+
+        <section class="first">
+            <div class="secImg">
+                <img src="assets/images/kids.png" alt="">
+            </div>
+            <div>
+                <h2 data-i18n="kids">Create profiles for kids</h2>
+                <span data-i18n="kidsBody">Send children on adventures with their favourite characters in a space made just for them—free with your membership.</span>
+            </div>
+        </section>
+        <div class="separation"></div>
+        <section class="faq">
+            <h2 data-i18n="faq">Frequently Asked Questions</h2>
+            <details class="faqbox">
+                <summary data-i18n="what">What is Netflix?</summary>
+                <p data-i18n="whatAnswer">Netflix is a subscription service for streaming movies, TV shows, documentaries and more.</p>
+            </details>
+            <details class="faqbox">
+                <summary data-i18n="cost">How much does Netflix cost?</summary>
+                <p data-i18n="costAnswer">Plans and prices vary by country. Check the available plans on Netflix when you sign up.</p>
+            </details>
+            <details class="faqbox">
+                <summary data-i18n="catalogue">What can I watch on Netflix?</summary>
+                <p data-i18n="catalogueAnswer">You can watch movies, series, documentaries, anime and kids’ shows. The catalogue varies by region.</p>
+            </details>
+            <details class="faqbox">
+                <summary data-i18n="where">Where can I watch?</summary>
+                <p data-i18n="whereAnswer">Watch on a supported smart TV, phone, tablet, computer or game console using the Netflix app or a browser.</p>
+            </details>
+        </section>
+        <div class="separation"></div>
+    </main>
+    <footer>
+        <div class="questions" data-i18n="questions">
+            Questions? Call 000-800-919-1694
+        </div>
+        <div class="footer">
+            <div class="footer-item">
+                <a href="https://ir.netflix.net/" data-i18n="investors">Investor Relations</a>
+                <a href="https://jobs.netflix.com/" data-i18n="jobs">Jobs</a>
+                <a href="https://help.netflix.com/en/node/14361" data-i18n="devices">Ways to Watch</a>
+                <a href="https://help.netflix.com/legal/termsofuse" data-i18n="terms">Terms of Use</a>
+            </div>
+
+            <div class="footer-item">
+                <a href="https://help.netflix.com/" data-i18n="help">Help Centre</a>
+                <a href="https://www.netflix.com/YourAccount" data-i18n="account">Account</a>
+                <a href="https://fast.com/" data-i18n="speed">Speed Test</a>
+                <a href="https://help.netflix.com/legal/notices" data-i18n="notices">Legal Notices</a>
+            </div>
+            <div class="footer-item">
+                <a href="https://media.netflix.com/" data-i18n="media">Media Centre</a>
+                <a href="https://help.netflix.com/legal/privacy" data-i18n="privacy">Privacy</a>
+                <button id="cookies" aria-haspopup="dialog" data-i18n="preferences">Cookie Preferences</button>
+                <a href="https://help.netflix.com/legal/corpinfo" data-i18n="corporate">Corporate</a>
+            </div>
+
+            <div class="footer-item">
+                <a href="https://help.netflix.com/contactus" data-i18n="contact">Contact Us</a>
+                <a href="https://www.netflix.com/browse/genre/839338" data-i18n="originals">Only on Netflix</a>
+            </div>
+        </div>
+    </footer>
+    <dialog aria-labelledby="settings-title" aria-describedby="settings-info">
+        <form method="dialog">
+            <h2 id="settings-title" data-i18n="preferences">Cookie Preferences</h2>
+            <p id="settings-info" data-i18n="storageInfo">This demo sets no cookies. You can save your language in this browser. This setting does not control external sites or embedded media.</p>
+            <label><input type="checkbox" id="remember"> <span data-i18n="remember">Remember my language on this device</span></label>
+            <p role="alert" hidden data-i18n="storageError">Browser storage is unavailable. Check your browser settings.</p>
+            <div>
+                <button class="btn" type="button" value="cancel" data-i18n="cancel">Cancel</button>
+                <button class="btn btn-red-sm" data-i18n="save">Save</button>
+            </div>
+        </form>
+    </dialog>
+</body>
+
+</html>
