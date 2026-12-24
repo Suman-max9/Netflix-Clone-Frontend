@@ -1,2 +1,2 @@
-# Report the website languages separately from the Python test suite.
-tests/**/*.py -linguist-detectable
+# Count the website languages only, regardless of the test framework.
+tests/** -linguist-detectable

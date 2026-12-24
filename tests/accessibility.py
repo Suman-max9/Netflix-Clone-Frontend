@@ -1,4 +1,4 @@
-"""Run axe-core locally against both languages and interactive states."""
+"""Check English and Hindi layouts with axe-core, contrast and reflow tests."""
 import os
 import re
 from pathlib import Path

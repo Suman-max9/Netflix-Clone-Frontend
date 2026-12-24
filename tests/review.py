@@ -1,4 +1,4 @@
-"""Run with Python and Playwright. No requests leave the browser."""
+"""Test offline interactions and video controls with Playwright in the selected browsers."""
 import sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
